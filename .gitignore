@@ -1,0 +1,47 @@
+# =========================
+# FRONTEND (React Native / Expo)
+# =========================
+frontend/node_modules/
+frontend/.expo/
+frontend/dist/
+frontend/web-build/
+frontend/expo-env.d.ts
+frontend/.env*
+frontend/npm-debug.*
+frontend/yarn-debug.*
+frontend/yarn-error.*
+frontend/*.tsbuildinfo
+frontend/ios/
+frontend/android/
+
+# =========================
+# BACKEND (Spring Boot / Java)
+# =========================
+backend/target/
+backend/build/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/!**/src/main/**/target/
+backend/!**/src/test/**/target/
+backend/*.class
+backend/.env*
+backend/src/main/resources/application-local.properties
+backend/.apt_generated
+backend/.classpath
+backend/.factorypath
+backend/.project
+backend/.settings
+backend/.springBeans
+backend/.sts4-cache
+
+# =========================
+# IDE & SYSTEM
+# =========================
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+Thumbs.db
+*.log
+.stakpak/
